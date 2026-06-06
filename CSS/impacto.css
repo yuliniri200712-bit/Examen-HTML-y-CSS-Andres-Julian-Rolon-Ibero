@@ -1,0 +1,161 @@
+.impact-section {
+    margin-bottom: 40px;
+}
+
+.impact-section h2 {
+    font-size: 2rem;
+    color: #2f4f2f;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.metric-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.metric-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #6c9f6c;
+    margin-bottom: 6px;
+    line-height: 1;
+}
+
+.metric-label {
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.metric-footnote {
+    font-size: 0.85rem;
+    color: #777;
+    font-style: italic;
+}
+
+.graph-container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 40px;
+}
+
+.graph-container h3 {
+    color: #2f4f2f;
+    margin-bottom: 6px;
+    font-size: 1.4rem;
+}
+
+.graph-subtitle {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.chart {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.chart-row {
+    display: block;
+}
+
+.chart-label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.bar-container {
+    background: #eee;
+    border-radius: 6px;
+    height: 24px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    border-radius: 6px;
+}
+
+.bar-rescued {
+    width: 100%;
+    background: #6c9f6c;
+}
+
+.bar-adopted {
+    width: 95%;
+    background: #2f4f2f;
+}
+
+.bar-relocated {
+    width: 90%;
+    background: #2f4f2f;
+}
+
+.narrative-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.narrative-card p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+@media (max-width: 1024px) {
+    .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 580px) {
+    .metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metric-card,
+    .graph-container,
+    .narrative-card {
+        padding: 20px;
+    }
+
+    .metric-number {
+        font-size: 2.2rem;
+    }
+}
